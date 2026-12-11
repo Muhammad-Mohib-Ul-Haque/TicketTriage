@@ -112,10 +112,13 @@ Logistic Regression        0.936     0.934  <- selected
 |---|---|---|---|
 | Synthetic sample (47 test rows) | Naive Bayes | 0.936 | 0.931 |
 | Synthetic sample (47 test rows) | **Logistic Regression** (selected) | 0.936 | 0.934 |
-| Bitext full dataset | *fill in after running option 6* | | |
+| Bitext full dataset (3,372 test rows) | **Naive Bayes** (selected) | 0.9967 | 0.9969 |
+| Bitext full dataset (3,372 test rows) | Logistic Regression | 0.9964 | 0.9966 |
 
 The sample scores are **not** a real measure of quality. The data is generated from
 templates, and with only 47 test rows each ticket changes accuracy by about 2%.
+
+Both scores are very high because Bitext is generated from templates, so these numbers are not what you would see on real customer messages. The two models differ by only 0.0003 macro-F1, which is within noise.
 
 ## Charts
 
