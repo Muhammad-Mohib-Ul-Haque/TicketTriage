@@ -30,6 +30,8 @@ If that file exists, the program uses it automatically.
 ```bash
 python main.py         # start the program
 python test_basic.py   # run the 5 automatic checks
+python main.py         # console version
+python gui.py          # GUI version
 ```
 
 | Option | What it does |
@@ -85,6 +87,7 @@ Logistic Regression        0.936     0.934  <- selected
 | `analytics.py` | Load and clean the dataset, Pandas/NumPy analysis, 3 charts |
 | `exceptions.py` | `TicketTriageError`, `InvalidMessageError`, `APIUnavailableError` |
 | `test_basic.py` | 5 simple automatic checks (plain `assert`, no extra libraries) |
+| `gui.py` | Window-based interface for classifying tickets |
 | `data/` | `sample_tickets.csv`, `sample_batch.csv` (both synthetic), `product_sample.json` |
 
 ## How the model is built
