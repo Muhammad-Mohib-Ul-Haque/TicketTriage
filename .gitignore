@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Program outputs (history, batch results, generated charts)
+outputs/
+
+# Big dataset (licence + size, download it separately)
+data/bitext_customer_support.csv
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
