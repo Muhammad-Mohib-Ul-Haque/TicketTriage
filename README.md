@@ -114,6 +114,12 @@ Logistic Regression        0.936     0.934  <- selected
 The sample scores are **not** a real measure of quality. The data is generated from
 templates, and with only 47 test rows each ticket changes accuracy by about 2%.
 
+## Charts
+
+![Category counts](images/01_category_counts.png)
+![Ticket length histogram](images/02_ticket_length_histogram.png)
+![Model scores](images/03_model_scores.png)
+
 ## Manual testing checklist
 
 - Option 1 with a normal message → category and team are shown.
